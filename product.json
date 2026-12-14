@@ -49,7 +49,7 @@
         "category",
         "avatar"
       ],
-      "fields_note": "CSV header read from the current signed-in sample endpoint on 2026-10-30; preserve exact order and duplicate names.",
+      "fields_note": "The API guide lists only `number` and `activated`. The sample includes additional profile columns. Treat these columns as optional.",
       "min_billable_numbers": 2000,
       "available": true,
       "product_id": 75
@@ -58,5 +58,5 @@
   "pricing_url": "https://numberchecker.ai/pricing",
   "maintainer": "NumberChecker",
   "license": "MIT",
-  "last_reviewed": "2026-10-30"
+  "last_reviewed": "2026-12-14"
 }
